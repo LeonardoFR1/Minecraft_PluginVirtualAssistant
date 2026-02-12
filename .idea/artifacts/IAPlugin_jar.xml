@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="IAPlugin:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/IAPlugin_jar</output-path>
+    <root id="archive" name="IAPlugin.jar">
+      <element id="module-output" name="IAPlugin" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../Servidores/1.7.10/spigot-1.7.10-SNAPSHOT-b1657.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
